@@ -37,7 +37,7 @@ To develop an automatic lighting control system for a house containing five room
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20122128.png)
 
 
 #### Working Principle
@@ -49,7 +49,7 @@ To develop an automatic lighting control system for a house containing five room
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20122214.png)
 
 #### Implementation Notes
 
@@ -78,7 +78,7 @@ To automate the filling and draining process of a slurry container using two pum
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20132426.png)
 
 #### Working Principle
 
@@ -93,7 +93,7 @@ To automate the filling and draining process of a slurry container using two pum
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20132443.png)
 
 #### Implementation Notes
 
@@ -124,7 +124,7 @@ To implement a time-delayed grinding operation that allows coolant circulation b
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20133644.png)
 
 #### Working Principle
 
@@ -136,7 +136,7 @@ To implement a time-delayed grinding operation that allows coolant circulation b
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20133724.png)
 
 #### Timer Configuration
 
@@ -172,7 +172,7 @@ To maintain lubrication during the coast-down period of a main motor after its o
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20175223.png)
 
 #### Required Working Principle
 
@@ -183,7 +183,7 @@ To maintain lubrication during the coast-down period of a main motor after its o
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20175311.png)
 
 #### Timer Configuration
 
@@ -226,7 +226,7 @@ To automate a wood sawing operation followed by a timed sawdust removal process.
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20141851.png)
 
 #### Working Principle
 
@@ -238,7 +238,7 @@ To automate a wood sawing operation followed by a timed sawdust removal process.
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20141959.png)
 
 #### Timer Configuration
 
@@ -278,7 +278,7 @@ To automate a conveyor-based package stamping operation using a position sensor 
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20144815.png)
 
 #### Working Principle
 
@@ -292,7 +292,7 @@ To automate a conveyor-based package stamping operation using a position sensor 
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20144855.png)
 
 #### Timer Configuration
 
@@ -332,7 +332,7 @@ To implement a timed machine startup alarm that alerts personnel when an industr
 
 #### Problem Statement
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20150023.png)
 
 #### Working Principle
 
@@ -345,7 +345,7 @@ To implement a timed machine startup alarm that alerts personnel when an industr
 
 #### Ladder Logic Implementation
 
-![SCREENSHOT]()
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Ladder-Logic-Industrial-Applications-Part-2/blob/main/Screenshot%202026-12-29%20150116.png)
 
 #### Timer Configuration
 
